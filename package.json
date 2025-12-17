@@ -1,0 +1,16 @@
+{
+  "name": "connector",
+  "module": "src/index.ts",
+  "type": "module",
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "mpp-client-net": "^1.2.3",
+    "yaml": "^2.8.2",
+    "zod": "^4.2.1"
+  }
+}
